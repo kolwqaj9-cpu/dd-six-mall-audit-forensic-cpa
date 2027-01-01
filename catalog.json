@@ -163,6 +163,10 @@
   [
    "DD-USDC-GOVCONTRACTS-INV-149",
    4
+  ],
+  [
+   "DD-USCO-GOVCONTRACTS-INV-149",
+   4
   ]
  ],
  "cabinets": [
@@ -15332,6 +15336,14 @@
    "skus_key": "DD-USDC-GOVCONTRACTS-INV-149",
    "skus_added": [
     "DD-USDC-GOVCONTRACTS-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T17:57:51Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USCO-GOVCONTRACTS-INV-149",
+   "skus_added": [
+    "DD-USCO-GOVCONTRACTS-INV-149"
    ]
   }
  ]
