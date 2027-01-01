@@ -58,3 +58,5 @@
 - DD-USPA-REGISTRYFILING-REC-149 (21604 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USPA-REGISTRYFILING-REC-149&gate=certificate&src=mall_audit_forensic_cpa
 
 - DD-USWA-GOVCONTRACTS-INV-149 (19366 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USWA-GOVCONTRACTS-INV-149&gate=certificate&src=mall_audit_forensic_cpa
+
+- DD-USDC-GOVCONTRACTS-INV-149 (4358 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USDC-GOVCONTRACTS-INV-149&gate=certificate&src=mall_audit_forensic_cpa
