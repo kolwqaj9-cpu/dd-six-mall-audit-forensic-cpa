@@ -175,6 +175,14 @@
   [
    "DD-USFL-REGISTRYFILING-INV-149",
    4
+  ],
+  [
+   "DD-USVA-REGISTRYFILING-INV-149",
+   4
+  ],
+  [
+   "DD-USOR-GOVCONTRACTS-INV-149",
+   4
   ]
  ],
  "cabinets": [
@@ -15368,6 +15376,15 @@
    "skus_key": "DD-USFL-REGISTRYFILING-INV-149",
    "skus_added": [
     "DD-USFL-REGISTRYFILING-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T18:13:07Z",
+   "cabinets_added": 8,
+   "skus_key": "DD-USOR-GOVCONTRACTS-INV-149,DD-USVA-REGISTRYFILING-INV-149",
+   "skus_added": [
+    "DD-USVA-REGISTRYFILING-INV-149",
+    "DD-USOR-GOVCONTRACTS-INV-149"
    ]
   }
  ]
