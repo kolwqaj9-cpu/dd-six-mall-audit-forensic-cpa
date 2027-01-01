@@ -47,3 +47,5 @@
 
 - DD-GLOBAL-GOVCONTRACTS-CORP-149 (4239 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-GOVCONTRACTS-CORP-149&gate=certificate&src=mall_audit_forensic_cpa
 - DD-GLOBAL-GOVCONTRACTS-LIMITED-149 (3582 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-GOVCONTRACTS-LIMITED-149&gate=certificate&src=mall_audit_forensic_cpa
+
+- DD-CA-GOVCONTRACTS-INV-149 (6141 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-CA-GOVCONTRACTS-INV-149&gate=certificate&src=mall_audit_forensic_cpa
