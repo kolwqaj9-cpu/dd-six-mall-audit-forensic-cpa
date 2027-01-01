@@ -75,3 +75,5 @@
 - DD-USCO-GOVCONTRACTS-149 (1129 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USCO-GOVCONTRACTS-149&gate=certificate&src=mall_audit_forensic_cpa
 
 - DD-USPA-GOVCONTRACTS-INV-149 (1109 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USPA-GOVCONTRACTS-INV-149&gate=certificate&src=mall_audit_forensic_cpa
+
+- DD-USDE-GOVCONTRACTS-INV-149 (945 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USDE-GOVCONTRACTS-INV-149&gate=certificate&src=mall_audit_forensic_cpa
