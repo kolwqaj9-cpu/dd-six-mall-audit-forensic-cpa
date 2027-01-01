@@ -51,3 +51,5 @@
 - DD-CA-GOVCONTRACTS-INV-149 (6141 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-CA-GOVCONTRACTS-INV-149&gate=certificate&src=mall_audit_forensic_cpa
 
 - DD-CA-LICENSEREGISTR-INV-149 (2118 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-CA-LICENSEREGISTR-INV-149&gate=certificate&src=mall_audit_forensic_cpa
+
+- DD-GB-GOVCONTRACTS-INV-149 (1579 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-GB-GOVCONTRACTS-INV-149&gate=certificate&src=mall_audit_forensic_cpa
