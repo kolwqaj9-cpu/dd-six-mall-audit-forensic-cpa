@@ -2,7 +2,7 @@
  "circle": "audit_forensic_cpa",
  "name": "Audit & Forensic Accounting Mall",
  "built_utc": "2027-01-01T11:35:19Z",
- "cabinets_total": 1399,
+ "cabinets_total": 1403,
  "skus": [
   [
    "DD-USNY-HEALTHCARENPIC-NPI-149",
@@ -154,6 +154,10 @@
   ],
   [
    "DD-USPA-REGISTRYFILING-REC-149",
+   4
+  ],
+  [
+   "DD-USWA-GOVCONTRACTS-INV-149",
    4
   ]
  ],
@@ -15308,6 +15312,14 @@
    "skus_added": [
     "DD-EU-GOVCONTRACTS-INV-149",
     "DD-USPA-REGISTRYFILING-REC-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T17:40:29Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USWA-GOVCONTRACTS-INV-149",
+   "skus_added": [
+    "DD-USWA-GOVCONTRACTS-INV-149"
    ]
   }
  ]
