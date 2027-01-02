@@ -199,6 +199,10 @@
   [
    "DD-USDE-GOVCONTRACTS-INV-149",
    4
+  ],
+  [
+   "DD-USIL-REGISTRYFILING-INV-149",
+   4
   ]
  ],
  "cabinets": [
@@ -15433,6 +15437,14 @@
    "skus_key": "DD-USDE-GOVCONTRACTS-INV-149",
    "skus_added": [
     "DD-USDE-GOVCONTRACTS-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T00:56:14Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USIL-REGISTRYFILING-INV-149",
+   "skus_added": [
+    "DD-USIL-REGISTRYFILING-INV-149"
    ]
   }
  ]
