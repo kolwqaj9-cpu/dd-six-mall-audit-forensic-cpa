@@ -83,3 +83,5 @@
 - DD-USMA-GOVCONTRACTS-INV-149 (521 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USMA-GOVCONTRACTS-INV-149&gate=certificate&src=dg2_audit_forensic_cpa_INV&cid=6D%7CGB%7Cgov_contracts%7Cformal_z3_highs%7CDataverse_DDI%7Cclo_legal%7Claw_review_defense
 
 - DD-USMN-REGISTRYFILING-INV-149 (332 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USMN-REGISTRYFILING-INV-149&gate=certificate&src=dg2_audit_forensic_cpa_INV&cid=6D%7CUS_FED%7Cregistry_filings%7Cformal_z3_highs%7CArelle_iXBRL%7Cclo_legal%7Caudit_forensic_cpa
+
+- DD-USTN-REGISTRYFILING-INV-149 (215 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USTN-REGISTRYFILING-INV-149&gate=certificate&src=dg2_audit_forensic_cpa_INV&cid=6D%7CUS_FED%7Cregistry_filings%7Cformal_z3_highs%7CArelle_iXBRL%7Cclo_legal%7Caudit_forensic_cpa%7CD7%3DANNU
