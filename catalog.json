@@ -207,6 +207,10 @@
   [
    "DD-USMA-GOVCONTRACTS-INV-149",
    4
+  ],
+  [
+   "DD-USMN-REGISTRYFILING-INV-149",
+   4
   ]
  ],
  "cabinets": [
@@ -15457,6 +15461,14 @@
    "skus_key": "DD-USMA-GOVCONTRACTS-INV-149",
    "skus_added": [
     "DD-USMA-GOVCONTRACTS-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T02:28:47Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USMN-REGISTRYFILING-INV-149",
+   "skus_added": [
+    "DD-USMN-REGISTRYFILING-INV-149"
    ]
   }
  ]
